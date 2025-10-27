@@ -1,0 +1,1 @@
+/Users/ujjwalsuthar/orderApp/android/app/build/intermediates/cxx/Debug/5e6o3w61/obj/arm64-v8a

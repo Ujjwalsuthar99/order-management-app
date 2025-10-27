@@ -1,0 +1,21 @@
+# Android build
+/android/.gradle/
+/android/app/build/
+/android/app/release/
+/android/app/debug/
+/android/app/outputs/
+
+# iOS build
+/ios/build/
+/ios/DerivedData/
+
+# Node modules
+/node_modules/
+
+# IDE files
+.idea/
+.vscode/
+
+# APKs
+*.apk
+

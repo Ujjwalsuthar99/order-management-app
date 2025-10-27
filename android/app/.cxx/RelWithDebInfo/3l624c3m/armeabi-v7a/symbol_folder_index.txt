@@ -1,0 +1,1 @@
+/Users/ujjwalsuthar/orderApp/android/app/build/intermediates/cxx/RelWithDebInfo/3l624c3m/obj/armeabi-v7a
